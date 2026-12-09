@@ -1,0 +1,588 @@
+date: '2026-12-09'
+total_count: 412
+papers:
+- 'Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy'
+- 'Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited
+  Study of Candidate Evaluation and Physical-Design Outcomes'
+- Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance
+- Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking
+- Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC
+  Architecture
+- 'Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe
+  Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails'
+- 'Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical
+  Gating and Sandboxed Meta-Optimization'
+- Can Large Language Models Pilot UAVs? A Capability-Boundary Study
+- Infant Cry Detection In Noisy Environment Using Blueprint Separable Convolutions
+  and Time-Frequency Recurrent Neural Network
+- 'Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models'
+- 'Arrow as Anchor: Inductive-Bias Guided Reaction Parsing for Chemical Diagrams'
+- Coarse complexity hides long-lived memory in confined non-commutative random walks
+- 'STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks'
+- 'Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic
+  Embeddings'
+- Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation
+- 'Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization'
+- 'PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing'
+- 'IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution
+  in Stateful LLM Agents'
+- A Comparative Analysis of Few-Shot Learning Models for Text-Based Diagnosis of Crop
+  Pests and Diseases in Ghana
+- Overlap-Aware Soft-InfoNCE for Fine-Grained Emotion Classification
+- 'NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from
+  Natural Language'
+- 'Outperforming Imperfect Demonstrator: Investigating Preference Integration in Adversarial
+  Imitation Learning'
+- Accelerating Streaming Data for AI with an Intelligent Memory Fabric
+- 'Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic
+  Runner for Tool-Using LLM Agents'
+- 'Just Add Noise: Renoise-Denoise is a Universal Primitive for Generative Control'
+- Partial backpropagation for efficient neural network training and adaptation
+- A Large-Scale Characterization of Human-Driven Agentic Workloads
+- A Multi-modal Framework for Analyzing Factors of Advertisement Liking and Prediction
+  of Purchase Intent Through Emotionomics
+- Interpretable Specifications for Sequential Refinement of LLM Output
+- 'fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan
+  Darija'
+- Breadth or Depth? Toward Adaptive Search in Reflective Prompt Optimization
+- Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language
+  Model Agents
+- 'Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic
+  RAG'
+- 'APPv2: Adaptive Patch Tokenization for Joint Operator Learning of Ship Flow and
+  Hull Pressure'
+- 'Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning
+  Models'
+- 'ECO: Evidence-Centric Optimization for Robust Reasoning under Joint Audio-Visual
+  Corruption'
+- Active Speaker Detection in Crowded Collaborative Classroom Environments
+- 'BC100-MultiSet: A Dataset and Multi-Task Framework for H&E-based Breast Cancer
+  Biomarker Prediction with Nuclear Maps for Morphological Interpretation'
+- 'Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic
+  Design'
+- 'Distillation, Organizational Weakness, and the Lag of Chinese AI Developers: ByteDance
+  as a Case Study'
+- 'Architectural Verifiability in Agent-to-Agent Systems: Design and Evaluation of
+  FORMA'
+- 'Right Tool, Wrong Task: Stopping Malicious Agent Skills Before They Act'
+- When Better AI Negotiators Make Worse Markets
+- Learning Stochastic Treatment Effects under Incremental Propensity Score Intervention
+- 'Text2Flowsheet: Generating DWSIM-Ready Flowsheets from Natural Language Descriptions'
+- 'Where the Tokens Go: Decision Models and Harness Optimizations in a Production
+  Coding Agent'
+- 'When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents'
+- Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization
+  with Specialized LLM Probes
+- Central Limit Theorem and Gaussian Fluctuations for Mean-Field Transformer Dynamics
+- A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement
+  Learning
+- 'PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks'
+- 'A Survey on Temporal Knowledge Graph Completion: Taxonomy, Progress, and Prospects'
+- 'A Survey on Multimodal Benchmarks: In the Era of Large AI Models'
+- 'The Automated but Risky Game: Modeling and Benchmarking LLM-Based Agent-to-Agent
+  Negotiations and Transactions in Consumer Markets'
+- 'Transferring Vision-Language-Action Models to Industry Applications: Architectures,
+  Performance, and Challenges'
+- 'WebOperator: Action-Aware Tree Search for Autonomous Agents in Web Environment'
+- How Do Latent Reasoning Methods Perform Under Weak and Strong Supervision?
+- 'Compression is all you need: Modeling Mathematics'
+- 'HintMR: Eliciting Stronger Mathematical Reasoning in Small Language Models'
+- 'LACE: Lattice Attention for Cross-thread Exploration'
+- 'NOVA: Fundamental Limits and Dynamics of Recursive AI-Driven Knowledge Discovery'
+- 'Inference Time Context Sparsity: Illusion or Opportunity?'
+- 'Picid: A Modular Evaluation Infrastructure for Reproducible PHM Across Tasks and
+  Domains'
+- 'WallZero: Mastering the Game of WallGo with Strategic Analysis'
+- 'SCALECUA: Scaling Computer Use Agents with Verifiable Task Synthesis and Efficient
+  Online RL'
+- Deferred Exposure of Future Trajectories for Verifiable Reasoning in Autonomous
+  Driving VLMs
+- 'AndroidReality: How Far Are Mobile Agents from the Real World?'
+- 'Harmful Content Is Not Enough: Continuation Framing Moderates In-Context Emergent
+  Misalignment'
+- 'FitAQA: A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language
+  Models'
+- 'Twin: Playing an Unknown Game with a Test-Time Digital Twin'
+- Constraint-Aware Synthetic Tabular Data Generation via Inter-Column Constraint Discovery
+  with LLM Agents
+- 'STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification
+  for Longitudinal Radiology Report Generation'
+- Can Generative AI Automate Data Extraction for Meta-Analysis? A Case Study on Intercropping
+  Research
+- The Silent Failures in Agentic Data Science
+- Actionable Meta-Requirements for AI Robustness Auditing
+- 'ECHOES: Seeing Beyond the Current Image via Recursive History Compression and Privileged
+  On-Policy Distillation'
+- 'SPEM: Structure-Aware Procedural Memory for Efficient Skill Use in LLM Agents'
+- 'IJev: Order-Invariant Decisions via Iterated Cyclic Reordering'
+- Predictive Gains and Causal Exclusions
+- 'Rethinking Radar 3D Perception: Representation Learning from Raw Spectra'
+- 'OBPFR: Outcome-Balanced PPO and Policy-Induced Flow Rectification for Flow-Based
+  VLA Policies'
+- Speculative Decoding Is Less Speculative Than You Think
+- 'Blind to What They Can Fix: A Detection Gap in Self-Improving Agents'
+- 'Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable
+  Beliefs Teaches Them to Act on What They Believe'
+- 'VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents'
+- 'Scout: A Game-Based Framework and Measured Simulation Study for Teaching Token,
+  Energy, and Water Awareness in AI-Assisted Programming'
+- 'MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space
+  Combinatorial Optimization'
+- 'VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for
+  Autonomous Research'
+- 'Plausible but Ungrounded: Etiology, Detection and Verification Limits of LLM Hallucination'
+- 'AGIBenchmark: Evaluating General-Purpose AI Agents in Dynamic Stateful Environments'
+- Learning Reusable Skills from Self-Correction for Mathematical Reasoning
+- 'RankSentry: Certifying Close Comparisons in AI Leaderboards with FDR-Controlled
+  Deployment Decisions'
+- RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably
+- 'FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control'
+- 'Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction'
+- 'FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery
+  and Development'
+- 'UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization'
+- 'QuadLoom: Agentic Edge-Flow Planning and Construction for Quad Mesh Retopology'
+- 'Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to
+  Fully Automatic'
+- Downstream Transfer of Scaling in Molecular Language Models
+- A Task-Level Analysis of Terminal-Bench-Science
+- Demystification of Few-shot and One-shot Learning
+- Trilevel and Multilevel Optimization using Monotone Operator Theory
+- 'Bridging Optimism and Pessimism via Optimization: A Unified Framework for Online
+  and Offline RL'
+- 'DWA: Differential Wavelet Amplifier for Image Super-Resolution'
+- A Study in Dataset Pruning for Image Super-Resolution
+- Federated Learning for Blind Image Super-Resolution
+- 'PupilSense: A Novel Application for Webcam-Based Pupil Diameter Estimation'
+- Webcam-based Pupil Diameter Prediction Benefits from Upscaling
+- 'A Low-Resolution Image is Worth 1x1 Words: Enabling Fine Image Super-Resolution
+  with Transformers and TaylorShift'
+- 'When 512x512 Is Not Enough: Local Degradation-Aware Multi-Diffusion for Extreme
+  Image Super-Resolution'
+- 'Just Leaf It: Accelerating Diffusion Classifiers with Hierarchical Class Pruning'
+- 'Distill the Best, Ignore the Rest: Improving Dataset Distillation with Loss-Value-Based
+  Pruning'
+- Multi-Label Scene Classification in Remote Sensing Benefits from Image Super-Resolution
+- A Study in Dataset Distillation for Image Super-Resolution
+- Intervention-Induced Distributional Responses for Open-World AI-Generated Image
+  Detection
+- 'Self-Healing Software Systems: Lessons from Nature, Powered by AI'
+- 'Projected Compression: Trainable Projection for Efficient Transformer Compression'
+- 'Statistical Mechanics of Short Trajectories in Elementary Cellular Automata: Backwards
+  from Attractors and Forwards from Random Initializations'
+- 'A Dataset-Centric Survey of Video Understanding: Benchmark Characteristics, Architectural
+  Evolution, and Future Directions'
+- Rapid generative design of task-tailored manipulators
+- 'BiFlowGNN: Amortized Inverse Reasoning for Dissipative Fluid Dynamics'
+- 'Reinforce-Ada: An Adaptive Sampling Framework under Non-linear RL Objectives'
+- 'Trustworthy Retrosynthesis: Eliminating Hallucinations with a Diverse Ensemble
+  of Reaction Scorers'
+- 'PORTool: Importance-Aware Policy Optimization with Rewarded Tree for Multi-Tool-Integrated
+  Reasoning'
+- 'TAMAS: Benchmarking Adversarial Risks in Multi-Agent LLM Systems'
+- 'DT-PBO: an Interpretable Tree-based Surrogate Model for Preferential Bayesian Optimization'
+- 'ML Compass: Navigating Capability, Cost, and Compliance Trade-offs in AI Model
+  Deployment'
+- How Large Language Models Misrepresent American Climate Opinions
+- Decentralized Autoregressive Generation
+- 'Revising the NIST Taxonomy of Defenses Against Prompt Injection and Jailbreaking:
+  A Systematic Review'
+- Semantics-Aware Generative Latent Data Augmentation for Zero-shot Speech Emotion
+  Recognition
+- Accelerating Large-Scale Dataset Distillation via Exploration-Exploitation Optimization
+- 'V-Reflection: Transforming MLLMs from Passive Observers to Active Interrogators'
+- 'RDFace: A Benchmark Dataset for Rare Disease Facial Image Analysis under Extreme
+  Data Scarcity and Phenotype-Aware Synthetic Generation'
+- 'BAAI Cardiac Agent: An intelligent multimodal agent for automated reasoning and
+  diagnosis of cardiovascular diseases from cardiac magnetic resonance imaging'
+- 'Gym-Anything: Turn Any Software into an Agent Environment'
+- A Diffusion-Contrastive Graph Neural Network with Virtual Nodes for Wind Nowcasting
+  in Unmonitored Locations
+- 'Beyond Static Sandboxing: Learned Capability Governance for Autonomous AI Agents'
+- 'Beyond Importance Sampling: Rejection Policy Optimization'
+- 'VQ-SAD: Vector Quantized Structure Aware Diffusion For Molecule Generation'
+- 'The two clocks and the innovation window: When and how generative models learn
+  rules'
+- Improving Reproducibility in Evaluation through Multi-Level Annotator Modeling
+- 'CR4T: Rewrite-Based Guardrails for Adolescent LLM Safety'
+- A mathematical theory of balancing relational generalization and memorization
+- 'BenchEvolver: Frontier Task Synthesis via Solution-Centric Evolution'
+- Correlation Matching in Constraint-Guided Physical Search
+- 'Sensorimotor World Models: Perception for Action via Inverse Dynamics'
+- 'MotionPyramid: Decide Slowly, Track Fast with Coarse-to-Fine Humanoid Motion Tokens'
+- Optimization Dynamics Imprint Semantic Specificity in Contrastive Embedding Norms
+- 'Diffusion-GR2: Diffusion Generative Reasoning Re-ranker'
+- Black-Box Inference of LLM Architectural Properties with Restrictive API Access
+- 'ALER-TI: Aligned Latent Embedding Retrieval for Time Series Imputation'
+- 'Failure is a Process: The Anatomy of CLI Coding Agent Trajectories'
+- When Do Multi-Agent Systems Help? An Information Bottleneck Perspective
+- 'Between Safe Boundaries: Exploiting Temporal Consistency for Jailbreaking Text-To-Video
+  Generation Models'
+- 'AgenticRepair: Multi-Faceted Program Context Engineering for Agentic Vulnerability
+  Repair'
+- 'PartMat: Material-Aware 3D Part Decomposition with a Single Global Latent'
+- 'FutureBridge: Token Selection Beyond Local Preference in Collaborative Decoding'
+- 'BrainWAM: Action-Space Coordination of Semantic Priors and Predictive Dynamics
+  for Autonomous Driving'
+- 'EMPIRE: Explicit Manipulation Planning as a Learnable Intermediate Representation
+  for Egocentric Hand-Motion Forecasting'
+- 'Inspicio: Open-Vocabulary, LLM-Based Sense Retrieval for Historical Languages'
+- 'Versioned Transitive Dependency-Closure Binding and Operation-Time Effect Governance
+  for Agent Skills: ClosureBound'
+- Matryoshka Hash Representations for Model-Aware Compact Semantic Retrieval
+- 'West-WRF AI 2-km: High-Resolution Prediction of Integrated Vapor Transport and
+  Precipitation'
+- Toward a Graded Measure of Belief Stability in Large Language Models
+- 'Summarize Before Grounding: Query-Guided Chunk Condensation for Long-Video Temporal
+  Grounding'
+- 'Mara Chain: Rethinking Failure as a Stepping Stone for AI System Auto-Evolution'
+- 'Audience-Bound Persistent Memory: Authorization Across the Memory Lifecycle'
+- 'CounterSteer: Suppressing Indirect Prompt Injection with Activation Steering'
+- 'UltraDub: Towards Authentic Dubbing by Unifying Visually-Steered Flow Learning
+  and Trajectory Guidance'
+- Multi-Agent Egocentric World Model with Fine-Grained Embodied Interaction
+- 'PrivacyGuard: Device-Side PII Protection for Cloud-Based Mobile GUI Agents'
+- 'GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evaluation'
+- 'Qwen-Audio-Jev: A Unified Interface for Audio Decisions'
+- 'LoopHIL: Looping Hardware into LLM-assisted Agents for Wireless Embedded Systems'
+- '4DMemory: Benchmarking Long-Horizon Spatiotemporal Memory with Harness-Augmented
+  Agents'
+- 'Freeze, Don''t Clone: Fine-Tuning with Expressive Policies Without Retaining Offline
+  Data'
+- 'Discussing politics with a chatbot: How political beliefs shape prompt formulation
+  for generative AI'
+- Artificial Shoppers and Attention Competition
+- 'Revisiting JiT: Denoising Correction and Late-Stage Pixel Refinement'
+- 'LLMs Exposed: Innovation, Reproducibility, and Transparency in Technical Reports'
+- 'Mind the Gap: A Deployed Multi-Agent System for Documentation Maintenance'
+- 'Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation
+  Inference'
+- 'Intent Contracts: Taking Tools Away from Agents'
+- 'MINT: Meeting-time Indicators for Truncation in Multi-Step Off-Policy RL'
+- 'Evolutionary AI Control: Population-Level Safety Under Reproduction, Heredity,
+  and Selection'
+- 'The algorithmic behavioral sink: Modeling the transition to irreversible demographic
+  collapse'
+- 'MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Reference-Filtered Traces'
+- 'PenGPT: A Generative Transformer for Handwriting and Sketches'
+- 'LongEarth-Seek: Keeping Long-Horizon Remote Sensing Reasoning on Track through
+  Process-Guided Evidence Seeking'
+- 'A Theoretical Perspective on Denoising Diffusion Probabilistic Models: The Denoising
+  Process as an Exact Reverse-Time Diffusion'
+- 'Gravis: Embodied-Native Pretraining for Generalizable World Action Models'
+- 'Dark-Zero: Learning to Illuminate via Evolving Degradations for Zero-Shot Low-Light
+  Enhancement'
+- 'MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents'
+- Logic Gate Graph Neural Networks with Exact Count-Preserving Rules
+- 'MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models'
+- 'Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets'
+- 'GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code
+  Reviews'
+- 'Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks'
+- 'Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift
+  in Self-Evolving LLM Agents'
+- 'ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot
+  Scenarios'
+- 'VerticalExploit: Will Agents Exploit to Finish the Job?'
+- 'Social Harness: Continual Self-Improvement for Robot Social Intelligence'
+- 'I Told You Not To: Coding Agents Break Owner Rules They Can Still See'
+- 'Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with
+  Multi-Agent Systems'
+- 'Redundancy as Insurance: Supervised Feature Selection for Doubly Incomplete Multi-View
+  Multi-Label Data'
+- 'GAL: Global-Anchored Learning for Memory-Free Continual Domain Shift Learning'
+- Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small
+  Target Detection
+- 'ClickWise: From Target Presence to Actionability in GUI Grounding'
+- 'Where Decisions End and Generation Begins: Discriminative Decision Primitives for
+  Medical Agents'
+- 'Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction
+  of Historical Print?'
+- Coreference Signals in Pretrained Language Model Attention
+- Coding2Anything
+- 'Errors Cascade but Answers Survive: Self-Exciting Error Dynamics in Mathematical
+  Chain-of-Thought Reasoning'
+- 'Beyond Reduction: Formalizing Undecidability Via Effective Inseparability'
+- 'FlashMEM: Bridging Agent Memory and Efficient LLM Inference'
+- 'How Compression Breaks Long Chain-of-Thought: Collapse, Dilation and Non-Termination'
+- 'BRIDGE: A Bias Register-Integrated Dataset for Generalized Evaluation of LLM Bias
+  Detection'
+- How robust are MedGemma 2's medical gains? An independent, contamination-aware audit
+  against its own base model
+- 'Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations'
+- 'LLM Capability Is Not a Scalar: Measuring the Shape of Reasoning-Model Behavior
+  with Path Consistency and Sampling Fingerprints'
+- Discourse Boundaries Shape Context Retrieval in Language Models
+- Label-Free Crosslingual Alignment for Visual Question Answering
+- Constraining Autoregressive Language Models to Attested Token Transitions with a
+  Corpus-Built Graph
+- 'DepMem: Reusable Dependency Memory for Syntax-Conditioned Lexical Reconstruction'
+- 'From Hating Owls to Hating People: Preference Labels Pass On a Judge''s Persona
+  but Not Its Target'
+- 'DGTune: Dynamic Hierarchical Gradient Aggregation for Multi-Dimensional Tutor Model
+  Optimization'
+- 'textGrain: Entropy-Calibrated Watermarking for Language Model Text'
+- 'LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models'
+- Constraint Lifecycle Tracking for Multi-Turn Instruction Following in Large Language
+  Models
+- 'Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large
+  Language Models'
+- Does Bias Jump at the Modality Boundary in LLM-based ASR?
+- 'GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents'
+- 'ReCAT: Recalibrating LLM Confidence on African-Language Tasks'
+- 'Stockmark-OCR: Failure-Driven Render-as-Annotation Synthesis with Verifiable Preference
+  and Policy Optimization for Complex Japanese Documents'
+- 'Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking
+  in a Full-Duplex Voice Model'
+- 'Influence Is Not Support: Detect Disagreement, Verify Support in Retrieval-Gated
+  Medical QA'
+- 'LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation
+  in RAG'
+- E-CONAN for Textual Generative Models Evaluation, SAMER as a Case Study
+- 'PatientLM: Controllable Patient Simulation for Interactive Medical Evaluation and
+  Training'
+- 'Same Text, Different Bindings: Relational Memory in Contextualized KV States'
+- 'RADI: Reasoning Anchor Guided Implicit Chain-of-Thought Distillation for Conversational
+  Stance Detection'
+- 'cbias: A Unified Toolkit for Benchmarking Contextual Biasing in ASR'
+- 'Who Translated the Buddha''s Word? TripitakaBench: Attributing, Dating, and Classifying
+  a Millennium of Chinese Sutras'
+- 'Can LLM Interviewers Hear What Is Not Said: A Benchmark and Human Interview Corpus
+  for Deep Listening'
+- Do Empathy Rewards Reflect Real Users?
+- Self-Guided Unsupervised Contrastive Learning for Extreme Zero-Shot Text Classification
+- LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know
+- 'Ermis Voice: Listening and Turn-Boundary Control for CPU-Based Telephone Voice
+  Agents'
+- Do AI Reviewers Converge? Diversity Collapse in Model-Generated Peer Review
+- Syllable-based Tokenization Improves Robustness for Atypical Speech
+- 'SORU: Decoupled-Subtraction Unlearning for Text Sequences in Post-Activation Space'
+- A Rank-Level Attribution Analysis for Log-Prob-Based Hallucination Detection
+- Explainable Hallucination Detection for Critical Token Identification Based on Log-probs
+- 'Sense-Based Annotation of Geographical Nouns in Ancient Greek and Latin: A Diachronic
+  Study with LLMs'
+- 'Bridging Local and Global Knowledge Gap: An LLM Augmented Dual-Scale Graph Learning
+  Framework for Joint Information Extraction'
+- 'From Supervision Scarcity to Scalable Practice: Structured LLM Feedback for Resistance-Aware
+  Counselor Training'
+- 'Micro-Perturb: An Automated Perturbation-Based Framework for Evaluating LLMs on
+  Table-Text Weakness Detection'
+- Evaluating Multilingual Sycophancy in Frontier Large Language Models
+- 'VoxNexus-MT-0.6B: Compact Multilingual Translation from Structural Compression
+  to Ultra-Low Bits'
+- 'Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early
+  Learning Standards Machine-Readable'
+- Characterizing the Geometric and Temporal Organization of Emotion in Neural Representation
+  Spaces
+- 'Explain First, Abstain Less: How Reasoning RL Bypasses Format-Bound Abstention'
+- 'EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering
+  Skill Libraries'
+- Hyperbolic Embedding Layers for Language Modeling
+- 'Scaling Looped Language Models: Regularization and Efficiency in Depth'
+- 'Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs'
+- What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades
+  in Financial Numerical QA
+- 'Sample Frequencies Are Not Probabilities: Label-Free Thresholds for Set-Valued
+  Self-Consistency'
+- 'Synthetic Identities as Demographic Priors: Anchoring Digital Twins to Estimate
+  Subgroup Opinion'
+- 'AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing
+  Language Agents'
+- 'DoZero: Tiny Portuguese Embedding Models Trained from Scratch'
+- 'nanoMaternalPFN: A Family of Efficient Lightweight Tabular Foundation Models for
+  Maternal and Perinatal Health Prediction'
+- 'LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint
+  Mining and Ontology Evolution'
+- 'The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal
+  Curse'
+- 'W\"uNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation
+  and the Cost of Romanization'
+- 'Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings'
+- 'Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion
+  Language Models'
+- 'Heimdal: A PII Masking Model That Outperforms OpenAI''s Privacy Filter and GLiNER2'
+- 'The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced,
+  or Validated'
+- 'AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent'
+- 'EvoSCM: Scientific Belief Revision Through Causal Model Evolution and Experimentation'
+- 'Let the Reranker Read the Judgment: Long Query-Focused Evidence and a Query-Adaptive
+  Mixture of Experts for Legal Retrieval'
+- 'Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating
+  Post-Training Evaluation'
+- 'Remember, but Drop the Clocks: Training-Free Denoising Residuals for Multimodal
+  Diffusion Language Models'
+- 'AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability
+  in AI Delegation'
+- 'Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents'
+- Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention
+  Evidence Across LLMs
+- 'DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models
+  and Procedural Graphs'
+- 'When to Look Again: Learning Observation Boundaries for Efficient Computer-Use
+  Agents'
+- Towards Scalable Speech Quality Assessment with Natural Language Reasoning and Descriptions
+- Coding Agents (Don't) Adhere to Process Requirements
+- 'Seeing the Conflict, Choosing Wrong: Diagnosing Explicit Reasoning Under Multimodal
+  Knowledge Conflict'
+- 'Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During
+  Sparsification or Pruning'
+- 'SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM
+  Agents'
+- 'Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent
+  Implementations'
+- Recoverable Context Compression for Long-Horizon LLM Agents
+- 'VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces'
+- Do Mixture-of-Experts Transformers Repair Routing Errors?
+- 'SELAS: Self-Evolving Legal Agent System'
+- 'LiTe: A Linear Probe Is Enough to Stop Latent Reasoning'
+- 'HarnessNet: From Engineered Harnesses to Unified Neural Feedback Control'
+- 'Quantized Models That Think Too Long: A Think-Budget Remedy for Speedup Dilution'
+- 'Multimodal Keyword Spotting: The UZH-CL Submission to the MISP 2026 Challenge'
+- Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning
+- 'LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space
+  In-Context Learning'
+- 'Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric
+  Speech Reconstruction'
+- 'AI-Moderated Patient Interviews at Scale: A New Methodology for Real-World Evidence'
+- 'TopoLearner: Topological Continual Learning for Large Language Models'
+- Poisson-Kernel Attention Initialization for Sparse MoE Pretraining
+- 'Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes
+  for LLM Serving'
+- 'GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking
+  in E-commerce Search'
+- 'MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS
+  Data'
+- 'ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching'
+- 'OpticsLab: Can LLM Agents Run Laboratory Experiments?'
+- 'The AI Sedition Acts: Sabotage-by-Omission in LLM Briefing Pipelines'
+- 'JyutFit: Measuring Tone-Melody Fit in Cantopop Beyond the 0243 Ladder'
+- 'Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for
+  Software Issue Localization'
+- How Predictable Is Expert Routing in MoE Models?
+- 'Why Edits Erase Untouched Facts: Capacity Separation in Delta-Rule Memory'
+- Execution-Verified Multiagent Pipelines for Natural Language Visualization Code
+  Generation
+- Ambient Scribing as a Contrast Agent for Clinical Documentation
+- 'OfficeRL: Training Office-Editing Agents via Verified Task Synthesis'
+- 'Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large
+  Audio-Language Models'
+- Training Language Models to Orchestrate Their Own Exploration
+- Reference-Free Skill-Based Self-Evolution for Professional Work
+- A standardized schema for automated meta-analysis of white-matter tracts literature
+- Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?
+- 'Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation
+  of Strategic Dialogue'
+- 'Effect-driven interpretation: Functors for natural language composition'
+- 'MAQuE: Benchmarking the Inquiry Capability of Medical Agents in Interactive Settings'
+- 'LLM-based Embeddings: Attention Values Encode Sentence Semantics Better Than Hidden
+  States'
+- 'Beyond Relative Difficulty: Absolute Difficulty Estimation for Efficient Adaptive
+  Self-Consistency'
+- Fine-tuning language encoding models on slow fMRI improves prediction for fast ECoG
+- 'CITA: A Chinese Implicit Toxicity Attack Benchmark via Implicit Enhancement and
+  Obfuscation Rewriting'
+- 'Recall Before You Rank: Similarity-Guided Top-$K$ Reuse for Efficient Long-Context
+  Attention'
+- 'Not the Dimension, the Norm: What Matters in Gradient-Free Weight Perturbation
+  of Language Models'
+- Domain-Specific Evaluation of Urdu Text-to-Speech Systems across Four Speech Domains
+- 'The Personalization Mirage: How LLMs Fabricate User Profiles, and Why Self-Monitoring
+  Misleads'
+- '"Many Are My Names": The Anatomy of the Assistant and Its Personas via Sparse Autoencoders'
+- 'LocUS: Head Selection and Subspace Projection for Targeted Activation Steering'
+- 'Agreement Is Not Validity: Cross-Model LLM Consensus in Diagnosing Student Failure
+  Modes in K-12 Math Tutoring Dialogue'
+- 'A Step in the Right Place: Understanding and Optimizing Timestep Placement in Continuous
+  Diffusion Language Models'
+- Are We Really Measuring Forgetting? Pitfalls in Evaluating Machine Unlearning for
+  Multimodal LLMs
+- 'SPARC: Spoken Profile Authorship Recognition Corpus'
+- 'CodeQuant2: Enhanced Outlier Mitigation and Adaptive Clustering for Low-Precision
+  LRMs'
+- Training decision models for simulating human respondents
+- 'Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token
+  Context'
+- 'PreLat: Prefill States as Latent Messages Between Model Families'
+- Long-Form Knowledge Graph-to-Text Generation
+- 'TableJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification'
+- Do Instruct and CoT Always Help? Task-Dependent Model Selection and Adaptation of
+  Open-Source LLMs for Biomedical Tasks
+- 'PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News'
+- 'PaperAvocado: Text-to-SVG Generation for Academic Illustrations'
+- Representations for Calibrating Uncertainty
+- Toward Plasticity-Preserving KL Regularization for Capability Retention in LLM Reinforcement
+  Learning
+- Quality-Aware Fragile Watermarking for Tamper-Sensitive Verification of LLM Outputs
+- 'Examining Phone Interpolation in Text-to-Speech Continua for Speech Perception
+  Research: A Test of the Ganong Effect'
+- Certified Bounds for KL-Constrained Robust Optimal Transport via $\epsilon$-Contamination
+  Sets
+- Library Design and Support Recovery in Sparse Symbolic Regression
+- Why and When Does Random Reshuffling Beat SGD?
+- Turning Predictors into Generators via Constructed Feedback
+- 'ClipVR-MGDA: Optimal Stochastic Algorithm for Generalized-Smooth Multi-Objective
+  Optimization'
+- 'Manifold-Based Alignment and Integration of Multi-Batch High-Dimensional Noisy
+  Data: A Diffusion Perspective'
+- Certifiably Optimal D-Optimal Design via Submodular Branch-and-Bound
+- Stein Transport for Generative Data Augmentation
+- Time reversal of Volterra generative diffusion models
+- 'Training-free Schr\{"o}dinger bridge data generation: A convergence analysis'
+- Impact of the shape parameter on the maximum likelihood estimator of the covariance
+  matrix for the $t$- distributions
+- 'Noise Features as a Regularization Mechanism in Random Forests: A Population Analysis
+  of Tree Complexity and MDI'
+- Finite-particle bias correction for entropy-regularised mean-field optimisation
+- The Statistical Complexity of Selective State-Space Models
+- 'Copying Up to Coincidence: Sharp Prices of Novelty and Privacy in Generative Sampling'
+- Neural Switch Optimization in Power Grids
+- Programming Model Behavior with Metagradient-Optimized Data
+- 'Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework'
+- Statistical Certification for Active Binary Classification
+- 'Robustness from the Prior: Regression in Context from Contaminated Tables'
+- Pointwise Resilient Learning
+- 'Transformers Can Learn Multiclass Classification In-Context: Isotropy Governs Generalization'
+- Hypercomplex Operational Latent Spaces
+- 'CoDyClust: Constrained Dynamic Clustering for Microblog Streams'
+- 'Transfer Learning for Singular Subspace Estimation: Minimax Optimality and Principal-Angle
+  Penalization'
+- 'Calibrated uncertainty for AI agents on a re-implemented qubit system-identification
+  benchmark: a conformal study'
+- Adaptive Sampling Gradient Tracking Algorithms for Decentralized Stochastic Optimization
+- Finite-Sample Concentration of the Minimizers of Nonconvex Empirical Risks
+- The Radiant Dissent of Gradient Descent Methods
+- 'Exclusive Lasso: A network diffusion perspective'
+- Label noise improves implicit regularization in linear networks for matrix sensing
+- 'Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis
+  of Interactive Scheduling Artifacts'
+- 'Giants in Motion: Dynamic Percolation and Broadcasting in Interacting Mobile Geometric
+  Graphs'
+- The $G$--Equivariant Gromov--Wasserstein distance
+- Bound-Optimized Randomized Kaczmarz for Least-Squares Problems
+- Suboptimal Performance of the Bayes Optimal Algorithm in Frequentist Best Arm Identification
+- 'DeepLINK-T: deep learning inference for time series data using knockoffs and LSTM
+  with applications to metagenomic data'
+- 'Data-driven Learning of Interaction Laws in Multispecies Particle Systems with
+  Gaussian Processes: Convergence Theory and Applications'
+- A Nonparametric Statistics Approach to Feature Selection in Deep Neural Networks
+  with Theoretical Guarantees
+- High-dimensional learning dynamics of multi-pass Stochastic Gradient Descent in
+  multi-index models
+- Model Selection and Parameter Estimation for Multidimensional Gaussian Mixture Models
+  with a Common Covariance Matrix
+- Unbounded Density Ratio Estimation and Its Application to Covariate Shift Adaptation
+- Twisted Schr\"odinger Bridge Matching
+- Semiparametric inference for impulse response functions using double/debiased machine
+  learning
+- 'Minimizing Integrated Local Entropy Violations with Neural Networks: $L_1$ Stability
+  and Convergence for Scalar Conservation Laws on Manifolds'
+- Observation-level Evaluation of Generative Models via the Relative Density Ratio
+- 'f-GRPO and Beyond: Divergence-Based Reinforcement Learning Algorithms for General
+  LLM Alignment'
+- Neural Networks Provably Learn Spectral Representations for Group Composition
+- Exact Posterior Score Estimation for Solving Linear Inverse Problems
+- Supervising the Chain Ladder
+- When Does Training on Synthetic Data Provably Work?
+- Unknown-scale sharp mean estimation under finite covariance
+- 'Information-Exploration Duality Under Identification: Sharp Regret Constants, Probe-Variance
+  Caps, and the Alignment Price of Confounding'
